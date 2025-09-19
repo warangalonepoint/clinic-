@@ -1,0 +1,1 @@
+export function guardRole(r){const role=localStorage.getItem('role'); if(!role){location.href='./login.html'; return;} if(r && role!==r && role!=='doctor'){alert('Access restricted to '+r); location.href='./login.html';}}
